@@ -72,6 +72,10 @@ article {
   padding-block: clamp(2.5rem, 7vw, 4.5rem);
 }
 
+.korean {
+  word-break: keep-all;
+}
+
 .english {
   border-top: 1px solid var(--line);
 }
